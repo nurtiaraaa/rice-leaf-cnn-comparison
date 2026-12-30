@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Rice Leaf Disease Classification: From-Scratch vs. Pre-trained CNNs"
+authors:
+  - family-names: Nurfauziah
+    given-names: Salwa Rizky
+    affiliation: Universitas Padjadjaran
+  - family-names: Fadhila
+    given-names: Resya
+    affiliation: Universitas Padjadjaran
+  - family-names: Anwar
+    given-names: Nur Tiara Azizah
+    affiliation: Universitas Padjadjaran
+  - family-names: Pravitasari
+    given-names: Anindya Apriliyanti
+    affiliation: Universitas Padjadjaran
+version: 1.0.0
+date-released: 2026-12-30
+license: MIT
